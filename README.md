@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋 I'm Andrew Emmanuel A. Abarientos
 
-<!--
-**andrewabarientos20/andrewabarientos20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Graduate from Ateneo de Naga University  
+💻 Front-End Developer | IoT Enthusiast | Mobile App Developer  
+📍 Naga City, Philippines
 
-Here are some ideas to get you started:
+## Tech Stack
+C • C++ • Java • JavaScript • Kotlin • Python • SQL  
+Git • Android Studio • VS Code • Linux • MATLAB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+- Front-End Developer Intern at REVLV Solutions Inc.
+- Developed mobile and IoT projects including Smart Prawn Aquaculture and Expensees.
+
+## Certifications
+- Certified Data Center Technician
+- Cisco Cybersecurity Essentials
+- Cisco Network Security
+
+## Connect
+📧 aeabarientos@gmail.com  
+💼 LinkedIn: www.linkedin.com/in/andrewabarientos
